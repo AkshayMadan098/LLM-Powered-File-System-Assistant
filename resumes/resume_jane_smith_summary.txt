@@ -1,0 +1,9 @@
+Jane Smith
+* Contact: jane.smith@email.com | Phone: 555-0233 | Portfolio: janesmith.dev
+* Professional Summary: Creative and detail-oriented Full Stack Developer with over 6 years of expertise in building modern, responsive web applications.
+* Skills: JavaScript, TypeScript, HTML5, CSS3, SQL, React, Next.js, Redux Toolkit, TailwindCSS, Node.js, Express, NestJS, MongoDB, PostgreSQL, AWS, Git
+* Professional Experience:
+  + Full Stack Engineer | WebBuilders | 2022 - Present
+  + Frontend Developer | CreativeApp | 2020 - 2022
+* Education:
+  + Bachelor of Science in Software Engineering | Tech Institute | 2016 - 2020

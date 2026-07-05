@@ -1,0 +1,2 @@
+* John Doe (resume_john_doe.pdf): Experienced Backend Engineer with expertise in Python web services, cloud infrastructure, and microservices orchestration.
+* Bob Jones (resume_bob_jones.txt): Backend developer with intermediate Python skills, using Python for scripting and automation.

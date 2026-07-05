@@ -1,0 +1,26 @@
+Bob Jones
+Email: bob.jones@email.com | Phone: 555-0344 | GitHub: github.com/bobjones
+
+PROFESSIONAL SUMMARY
+Dedicated backend developer with over 5 years of deep experience in building enterprise Java applications, database optimization, and container orchestration. Familiar with Python for scripting and automation.
+
+SKILLS
+- Languages: Java, Python (Intermediate), SQL
+- Frameworks & Libraries: Spring Boot, Spring Cloud, Hibernate
+- Databases: MySQL, PostgreSQL, Redis
+- DevOps & Tools: Kubernetes, Docker, Jenkins CI/CD, Git, Linux
+
+EXPERIENCE
+Backend Developer | SystemSystems | 2021 - Present
+- Designed and maintained high-throughput REST APIs using Spring Boot, servicing over 50,000 daily active users.
+- Migrated legacy monolithic systems to a microservices architecture using Spring Cloud and Docker, improving system reliability by 25%.
+- Implemented CI/CD pipelines using Jenkins, reducing deployment errors and pipeline runtime by 40%.
+- Used Python scripts to automate database backups, schema migrations, and log monitoring tasks.
+
+Software Engineer | DevGroup | 2019 - 2021
+- Developed and optimized database schemas in PostgreSQL, resulting in a 15% reduction in query latency.
+- Collaborated with frontend teams to integrate user-facing elements with server-side logic.
+- Maintained unit and integration test coverage above 85% using JUnit and Mockito.
+
+EDUCATION
+Bachelor of Science in Computer Science | State University | 2015 - 2019

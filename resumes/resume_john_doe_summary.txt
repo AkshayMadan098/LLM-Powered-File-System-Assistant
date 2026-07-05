@@ -1,0 +1,6 @@
+Summary of John Doe's Resume:
+* Contact: john.doe@email.com | Phone: 555-0199 | Location: San Francisco, CA
+* Professional Summary: Experienced Backend Engineer specializing in Python web services, cloud infrastructure (AWS), and microservices orchestration.
+* Skills: Python, SQL, Bash, Django, FastAPI, Flask, AWS, Docker, Git, PostgreSQL, MySQL, Redis
+* Experience: Senior Software Engineer at TechCorp, Software Developer at SoftSolutions
+* Education: Bachelor of Science in Computer Engineering from University of California, Berkeley
